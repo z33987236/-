@@ -1,0 +1,148 @@
+<svg width="1536" height="1024" viewBox="0 0 1536 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1536" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#F4F8FC"/>
+      <stop offset="1" stop-color="#EAF3FC"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".92"/>
+      <stop offset=".48" stop-color="#F7FCFF" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#E8F5FF" stop-opacity=".54"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".45" stop-color="#D8E7F6"/>
+      <stop offset="1" stop-color="#B7CDE4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#6EA8DD" flood-opacity=".18"/>
+    </filter>
+    <filter id="deepShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#5F96CD" flood-opacity=".22"/>
+    </filter>
+    <style>
+      .cn{font-family:"Microsoft YaHei UI","Microsoft YaHei",Arial,sans-serif}
+      .title{font-weight:700;fill:#173B63}
+      .muted{fill:#6D829B}
+      .small{font-size:14px}
+      .label{font-size:16px;fill:#5D7190}
+      .glassStroke{stroke:url(#silver);stroke-width:1.2}
+      .glassBody{fill:url(#glass)}
+      .shine{fill:#fff;opacity:.62}
+    </style>
+  </defs>
+
+  <g id="00 背景与环境光">
+    <rect width="1536" height="1024" fill="url(#bg)"/>
+    <rect y="0" width="1536" height="246" fill="#FFFFFF" opacity=".48"/>
+    <ellipse cx="820" cy="410" rx="390" ry="300" fill="#E4F2FF" opacity=".68"/>
+    <ellipse cx="1240" cy="480" rx="260" ry="430" fill="#DDF5F6" opacity=".52"/>
+    <rect x="238" y="796" width="1040" height="150" rx="75" fill="#ECECFF" opacity=".48"/>
+  </g>
+
+  <g id="01 应用框架-左侧导航">
+    <rect x="24" y="28" width="210" height="968" rx="30" fill="#D9E7F6" opacity=".55" filter="url(#softShadow)"/>
+    <rect x="25" y="29" width="208" height="966" rx="29" class="glassBody glassStroke"/>
+    <path d="M48 50h160" stroke="#fff" stroke-width="3" opacity=".85"/>
+    <text x="58" y="82" class="cn title" font-size="24">综合缴费</text>
+    <text x="58" y="110" class="cn muted" font-size="14">凭证数字化管理平台</text>
+    <rect x="30" y="146" width="188" height="44" rx="14" fill="#E5F8F1"/>
+    <rect x="34" y="153" width="5" height="28" rx="3" fill="#6ED3AC"/>
+    <circle cx="69" cy="164" r="13" fill="#6ED3AC"/>
+    <text x="96" y="170" class="cn title" font-size="16" font-weight="700">平台首页</text>
+    <g class="cn muted" font-size="16">
+      <circle cx="69" cy="222" r="13" fill="#D9E8F7"/><text x="96" y="228">综合缴费</text>
+      <circle cx="69" cy="280" r="13" fill="#D9E8F7"/><text x="96" y="286">数电发票</text>
+      <circle cx="69" cy="338" r="13" fill="#D9E8F7"/><text x="96" y="344">凭证池</text>
+      <circle cx="69" cy="396" r="13" fill="#D9E8F7"/><text x="96" y="402">交易对账</text>
+      <circle cx="69" cy="454" r="13" fill="#D9E8F7"/><text x="96" y="460">风险预警</text>
+      <circle cx="69" cy="512" r="13" fill="#D9E8F7"/><text x="96" y="518">统计分析</text>
+      <circle cx="69" cy="570" r="13" fill="#D9E8F7"/><text x="96" y="576">系统配置</text>
+    </g>
+    <circle cx="77" cy="939" r="19" fill="#BCD4EE"/>
+    <text x="110" y="940" class="cn title" font-size="15">财务中心</text>
+    <text x="110" y="962" class="cn muted" font-size="12">Finance Admin</text>
+  </g>
+
+  <g id="02 顶部状态栏">
+    <text x="280" y="74" class="cn title" font-size="32">平台首页</text>
+    <text x="280" y="105" class="cn muted" font-size="15">全院非医疗缴费、开票、对账与凭证风险的统一监控视图</text>
+    <rect x="946" y="46" width="300" height="54" rx="18" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="982" y="80" class="cn muted" font-size="14">搜索订单 / 凭证 / 发票</text>
+    <rect x="1272" y="48" width="48" height="48" rx="18" fill="#fff" opacity=".86"/>
+    <circle cx="1309" cy="63" r="5" fill="#F06B6B"/>
+    <rect x="1342" y="46" width="138" height="54" rx="18" fill="#fff" opacity=".86"/>
+    <text x="1370" y="80" class="cn" font-size="14" fill="#48607D">2026-08-15</text>
+  </g>
+
+  <g id="03 顶部关键指标卡">
+    <g id="今日收款"><rect x="280" y="132" width="214" height="116" rx="22" class="glassBody glassStroke" filter="url(#softShadow)"/><text x="304" y="166" class="cn label">今日收款</text><text x="304" y="208" class="cn title" font-size="30">¥ 82.6万</text><rect x="436" y="160" width="30" height="30" rx="12" fill="#438DF4"/><text x="388" y="218" class="cn small" fill="#438DF4">+12.8%</text></g>
+    <g id="待开票"><rect x="516" y="132" width="214" height="116" rx="22" class="glassBody glassStroke" filter="url(#softShadow)"/><text x="540" y="166" class="cn label">待开票</text><text x="540" y="208" class="cn title" font-size="30">318</text><rect x="672" y="160" width="30" height="30" rx="12" fill="#8C7CF6"/><text x="624" y="218" class="cn small" fill="#8C7CF6">自动派单</text></g>
+    <g id="对账差异"><rect x="752" y="132" width="214" height="116" rx="22" class="glassBody glassStroke" filter="url(#softShadow)"/><text x="776" y="166" class="cn label">对账差异</text><text x="776" y="208" class="cn title" font-size="30">17</text><rect x="908" y="160" width="30" height="30" rx="12" fill="#F2AA46"/><text x="860" y="218" class="cn small" fill="#F2AA46">需复核</text></g>
+    <g id="凭证风险"><rect x="988" y="132" width="214" height="116" rx="22" class="glassBody glassStroke" filter="url(#softShadow)"/><text x="1012" y="166" class="cn label">凭证风险</text><text x="1012" y="208" class="cn title" font-size="30">23</text><rect x="1144" y="160" width="30" height="30" rx="12" fill="#F16B6B"/><text x="1096" y="218" class="cn small" fill="#F16B6B">预警</text></g>
+    <g id="今日核销"><rect x="1224" y="132" width="214" height="116" rx="22" class="glassBody glassStroke" filter="url(#softShadow)"/><text x="1248" y="166" class="cn label">今日核销</text><text x="1248" y="208" class="cn title" font-size="30">1,246</text><rect x="1380" y="160" width="30" height="30" rx="12" fill="#5ECFA8"/><text x="1332" y="218" class="cn small" fill="#5ECFA8">98.7%</text></g>
+  </g>
+
+  <g id="04 中心空间玻璃卡片轮播">
+    <rect x="374" y="348" width="360" height="260" rx="32" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="420" y="398" class="cn" font-size="24" font-weight="700" fill="#675FB4">数电发票</text>
+    <text x="420" y="434" class="cn muted" font-size="15">自动生成 186 张，待人工复核 21 张</text>
+    <rect x="420" y="540" width="236" height="12" rx="6" fill="#9287F7" opacity=".84"/>
+    <rect x="596" y="300" width="454" height="336" rx="38" fill="#D8E7F6" opacity=".55" filter="url(#deepShadow)"/>
+    <rect x="596" y="300" width="454" height="336" rx="38" class="glassBody glassStroke"/>
+    <rect x="620" y="316" width="380" height="6" rx="3" fill="#fff" opacity=".75"/>
+    <rect x="646" y="505" width="142" height="38" rx="16" fill="#E5F8F1"/>
+    <text x="646" y="358" class="cn label">当前重点流程</text>
+    <text x="646" y="402" class="cn title" font-size="34">凭证智能收单</text>
+    <text x="646" y="440" class="cn muted" font-size="17">OCR 结构化、验真验重、合规预审</text>
+    <text x="646" y="468" class="cn muted" font-size="17">与报销单、入账反馈形成闭环</text>
+    <text x="674" y="531" class="cn" font-size="15" font-weight="700" fill="#268E72">当前处理</text>
+    <rect x="844" y="388" width="86" height="112" rx="18" fill="#fff" opacity=".94"/>
+    <rect x="862" y="414" width="48" height="4" rx="2" fill="#AFC5DE"/>
+    <rect x="862" y="438" width="38" height="4" rx="2" fill="#AFC5DE"/>
+    <circle cx="899" cy="477" r="15" fill="#6ED3AC" opacity=".9"/>
+    <rect x="960" y="348" width="330" height="260" rx="32" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="1006" y="398" class="cn" font-size="24" font-weight="700" fill="#246BB9">交易对账</text>
+    <text x="1006" y="434" class="cn muted" font-size="15">微信、票据、订单自动比对</text>
+    <rect x="1006" y="540" width="196" height="12" rx="6" fill="#438DF4" opacity=".8"/>
+  </g>
+
+  <g id="05 左侧趋势与队列">
+    <rect x="280" y="276" width="276" height="260" rx="26" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="318" y="330" class="cn title" font-size="22">收缴趋势</text>
+    <text x="318" y="358" class="cn muted" font-size="14">近 7 日非医疗缴费</text>
+    <path d="M326 458 C370 430 385 414 442 436 C486 453 505 384 552 426" stroke="#438DF4" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <line x1="318" y1="478" x2="574" y2="478" stroke="#D4E4F2" stroke-width="3"/>
+    <text x="318" y="505" class="cn title" font-size="28">¥ 486.2万</text>
+    <rect x="280" y="562" width="276" height="192" rx="26" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="318" y="616" class="cn title" font-size="22">待办队列</text>
+    <rect x="318" y="650" width="178" height="10" rx="5" fill="#6ED3AC"/>
+    <rect x="318" y="682" width="214" height="10" rx="5" fill="#438DF4" opacity=".78"/>
+    <rect x="318" y="714" width="132" height="10" rx="5" fill="#F2AA46" opacity=".82"/>
+  </g>
+
+  <g id="06 右侧智能详情面板">
+    <rect x="1180" y="276" width="296" height="478" rx="30" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="1218" y="336" class="cn title" font-size="24">智能风险详情</text>
+    <text x="1218" y="366" class="cn muted" font-size="14">凭证池实时审核</text>
+    <rect x="1218" y="396" width="220" height="78" rx="18" fill="#FFF5E6"/><text x="1240" y="426" class="cn" font-size="16" font-weight="700" fill="#9B6124">重复提交疑似</text><text x="1240" y="452" class="cn small" fill="#B37A35">8 条待确认</text>
+    <rect x="1218" y="492" width="220" height="78" rx="18" fill="#FFF0F0"/><text x="1240" y="522" class="cn" font-size="16" font-weight="700" fill="#A44949">发票验真失败</text><text x="1240" y="548" class="cn small" fill="#B65D5D">3 条需退回</text>
+    <rect x="1218" y="588" width="220" height="78" rx="18" fill="#EAFBF5"/><text x="1240" y="618" class="cn" font-size="16" font-weight="700" fill="#268E72">自动通过</text><text x="1240" y="644" class="cn small" fill="#469D84">今日 742 张</text>
+    <rect x="1218" y="698" width="220" height="42" rx="21" fill="#438DF4"/><text x="1274" y="724" class="cn" font-size="15" font-weight="700" fill="#fff">查看处理队列</text>
+  </g>
+
+  <g id="07 底部业务流程时间线">
+    <rect x="280" y="790" width="1196" height="170" rx="30" class="glassBody glassStroke" filter="url(#softShadow)"/>
+    <text x="324" y="844" class="cn title" font-size="22">今日闭环进度</text>
+    <g class="cn muted" font-size="14">
+      <circle cx="338" cy="902" r="14" fill="#9287F7"/><line x1="373" y1="902" x2="489" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="308" y="938">项目配置</text>
+      <circle cx="496" cy="902" r="14" fill="#438DF4"/><line x1="531" y1="902" x2="647" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="466" y="938">应收发布</text>
+      <circle cx="654" cy="902" r="14" fill="#6ED3AC"/><line x1="689" y1="902" x2="805" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="624" y="938">用户缴费</text>
+      <circle cx="812" cy="902" r="14" fill="#6ED3AC"/><line x1="847" y1="902" x2="963" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="776" y="938">核销/退款</text>
+      <circle cx="970" cy="902" r="14" fill="#9287F7"/><line x1="1005" y1="902" x2="1121" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="940" y="938">数电开票</text>
+      <circle cx="1128" cy="902" r="14" fill="#F2AA46"/><line x1="1163" y1="902" x2="1279" y2="902" stroke="#D1E2F2" stroke-width="5" stroke-linecap="round"/><text x="1098" y="938">交易对账</text>
+      <circle cx="1286" cy="902" r="14" fill="#438DF4"/><text x="1256" y="938">凭证入账</text>
+    </g>
+  </g>
+</svg>

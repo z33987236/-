@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>综合缴费及凭证数字化管理平台 - 首页</title>
+    <link rel="stylesheet" href="style.css?v=20260817-pass3">
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script defer src="interactions.js?v=20260817-pass3"></script>
+  </head>
+  <body>
+    <div class="stage">
+      <aside class="sidebar glass">
+        <div class="brand">
+          <div class="brand-mark">W3</div>
+          <div>
+            <strong>WenXiBuddy</strong>
+            <span>缴费凭证中台</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="主导航">
+          <a class="nav-item active" href="#"><span class="nav-icon">□</span>任务管理</a>
+          <a class="nav-item" href="#"><span class="nav-icon">▣</span>项目总览</a>
+          <a class="nav-item" href="#"><span class="nav-icon">▤</span>文件归档</a>
+          <a class="nav-item" href="#"><span class="nav-icon">◇</span>日程管理</a>
+          <a class="nav-item" href="#"><span class="nav-icon">◎</span>团队协作</a>
+          <a class="nav-item" href="#"><span class="nav-icon">◌</span>智能分析</a>
+          <a class="nav-item" href="#"><span class="nav-icon">⚙</span>设置中心</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="workspace-button" type="button">
+            <span>我的工作区</span>
+            <span>+</span>
+          </button>
+          <button class="workspace-button strong" type="button">
+            <span>产品研发中心</span>
+            <span>⌄</span>
+          </button>
+          <div class="profile-card">
+            <div class="avatar">BR</div>
+            <div>
+              <strong>Brandon</strong>
+              <span>产品经理</span>
+            </div>
+            <span class="profile-arrow">›</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div class="page-title">
+            <h1>任务管理</h1>
+            <p>高效规划 · 智能协同 · 缴费联动</p>
+          </div>
+          <label class="search-box">
+            <span>⌕</span>
+            <input type="search" value="搜索任务、项目或文件..." aria-label="搜索">
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="top-actions">
+            <button class="icon-button" type="button">◔</button>
+            <button class="icon-button" type="button">✉</button>
+            <button class="primary-button" type="button">+ 新增任务</button>
+            <button class="round-button" type="button">⌄</button>
+          </div>
+        </header>
+
+        <section class="kpi-row" aria-label="今日概览">
+          <article class="kpi-card glass">
+            <div>
+              <span class="eyebrow">今日待办</span>
+              <strong>12</strong>
+              <small>缴费单 <b class="up">+20%</b></small>
+            </div>
+            <span class="kpi-icon blue">▤</span>
+          </article>
+          <article class="kpi-card glass">
+            <div>
+              <span class="eyebrow">进行中</span>
+              <strong>28</strong>
+              <small>校验中 <b class="up">+8%</b></small>
+            </div>
+            <span class="kpi-icon mint">⌁</span>
+          </article>
+          <article class="kpi-card glass">
+            <div>
+              <span class="eyebrow">已完成</span>
+              <strong>56</strong>
+              <small>归档中 <b class="up">+15%</b></small>
+            </div>
+            <span class="kpi-icon violet">✓</span>
+          </article>
+          <article class="kpi-card glass compact">
+            <div>
+              <span class="eyebrow">逾期任务</span>
+              <strong>3</strong>
+              <small>较昨日 <b class="down">-40%</b></small>
+            </div>
+            <span class="kpi-icon coral">!</span>
+          </article>
+        </section>
+
+        <section class="task-section">
+          <div class="task-heading">
+            <div>
+              <h2>任务看板</h2>
+              <div class="tab-row">
+                <button class="chip active" type="button">全部任务</button>
+                <button class="chip" type="button">我负责的</button>
+                <button class="chip" type="button">我参与的</button>
+                <button class="chip" type="button">状态 ⌄</button>
+              </div>
+            </div>
+            <div class="board-tools">
+              <button type="button">筛选</button>
+              <button type="button">排序</button>
+              <button type="button">☰</button>
+            </div>
+          </div>
+
+          <div class="board-grid">
+            <section class="task-list glass" aria-label="任务列表">
+              <div class="task-group open">
+                <div class="group-title"><span class="dot mint"></span>需求评审 <b>3</b><span>⌃</span></div>
+                <article class="task-row">
+                  <span>WBX-2025-001</span>
+                  <strong>需求评审会</strong>
+                  <em class="state ok">通过</em>
+                  <time>今天 10:00</time>
+                </article>
+                <article class="task-row">
+                  <span>WBX-2025-002</span>
+                  <strong>用户调研反馈</strong>
+                  <em class="state warn">中</em>
+                  <time>今天 14:00</time>
+                </article>
+                <article class="task-row">
+                  <span>WBX-2025-003</span>
+                  <strong>商品价格联调</strong>
+                  <em class="state hot">高</em>
+                  <time>明天 09:30</time>
+                </article>
+              </div>
+
+              <div class="task-group">
+                <div class="group-title"><span class="dot blue"></span>产品设计 <b>4</b><span>⌄</span></div>
+                <article class="task-row">
+                  <span>WBX-2025-004</span>
+                  <strong>交互流程设计</strong>
+                  <em class="state ok">进行中</em>
+                  <time>周五</time>
+                </article>
+                <article class="task-row">
+                  <span>WBX-2025-005</span>
+                  <strong>票据样式评审</strong>
+                  <em class="state warn">待定</em>
+                  <time>周六</time>
+                </article>
+              </div>
+
+              <div class="task-group closed">
+                <div class="group-title"><span class="dot violet"></span>开发实现 <b>5</b><span>⌄</span></div>
+              </div>
+            </section>
+
+            <section class="hero-board glass" aria-label="中央任务流">
+              <div class="soft-map"></div>
+              <div class="deck">
+                <article class="deck-card card-a">
+                  <span>项目文档</span>
+                  <strong>2025 · Q2</strong>
+                  <b>87%</b>
+                  <em>完成度</em>
+                </article>
+                <article class="deck-card card-b"><span>缴费核验</span></article>
+                <article class="deck-card card-c"><span>票据生成</span></article>
+                <article class="deck-card card-d active"><span>项目归档</span></article>
+                <article class="deck-card card-e"><span>对账确认</span></article>
+                <article class="deck-card card-f"><span>凭证入库</span></article>
+                <article class="deck-card card-g"><span>智能提醒</span></article>
+                <article class="deck-card card-h"><span>院内复核</span></article>
+                <article class="deck-card card-i"><span>数据同步</span></article>
+                <article class="deck-card card-j"><span>凭证推送</span></article>
+                <article class="deck-card card-k"><span>自动归集</span></article>
+              </div>
+            </section>
+
+            <aside class="detail-panel glass" aria-label="智能详情">
+              <div class="panel-title">
+                <h2>智能详情</h2>
+                <span>⌕</span>
+              </div>
+              <div class="detail-block">
+                <small>WBX-2025-001</small>
+                <h3>需求评审会</h3>
+                <span class="priority">高优先级</span>
+                <p>算法多维度分析需求范围，明确核心目标与验收标准，输出需求评审结论。</p>
+              </div>
+              <dl class="meta-list">
+                <div><dt>负责人</dt><dd><span class="mini-avatar">BR</span>Brandon</dd></div>
+                <div><dt>所属项目</dt><dd>WenXiBuddy 2.0</dd></div>
+                <div><dt>截止时间</dt><dd>2025-05-24 18:00</dd></div>
+                <div><dt>当前状态</dt><dd><span class="dot mint"></span>进行中</dd></div>
+                <div><dt>文件包</dt><dd><span class="dot coral"></span>高</dd></div>
+              </dl>
+              <div class="tag-row">
+                <span>评审</span>
+                <span>需求</span>
+                <span>关键路径</span>
+              </div>
+              <div class="ai-card">
+                <h3>AI 助手建议</h3>
+                <p>建议关联缴费凭证字段与收费窗口规则，提前检查票据模板映射。</p>
+                <button type="button">查看建议详情</button>
+              </div>
+              <div class="floating-actions">
+                <button type="button">编辑任务</button>
+                <button class="done" type="button">完成任务</button>
+                <button class="more" type="button">⋯</button>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="timeline glass" aria-label="今日业务进度">
+          <div class="timeline-head">
+            <h2>项目时间线</h2>
+            <span>2025年5月</span>
+            <div class="timeline-actions"><button type="button">周</button><button type="button">今天</button></div>
+          </div>
+          <div class="timeline-body">
+            <div class="legend">
+              <span><i class="mint-bg"></i>需求评审</span>
+              <span><i class="blue-bg"></i>产品设计</span>
+              <span><i class="violet-bg"></i>开发实现</span>
+              <span><i class="amber-bg"></i>测试验证</span>
+            </div>
+            <div class="schedule">
+              <div class="days">
+                <span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span class="today">24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+              </div>
+              <div class="lane"><span class="bar mint-bar">需求评审会　5.18 - 5.24</span></div>
+              <div class="lane"><span class="bar blue-bar">交互流程设计　5.22 - 6.05</span></div>
+              <div class="lane"><span class="bar green-bar">核心功能开发　5.26 - 6.15</span></div>
+              <div class="lane"><span class="bar violet-bar">测试验证　6.10 - 6.20</span></div>
+              <div class="today-line"></div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </body>
+</html>

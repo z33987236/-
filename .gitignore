@@ -1,0 +1,17 @@
+# Dependency and package-manager caches
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+
+# Local runtime and diagnostic files
+*.log
+qa-screenshots/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
